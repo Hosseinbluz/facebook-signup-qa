@@ -1,0 +1,14 @@
+{
+  "name": "saucedemo-qa-automation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright automation suite for the SauceDemo QA challenge",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:report": "playwright show-report playwright-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1"
+  }
+}

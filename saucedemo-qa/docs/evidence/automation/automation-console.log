@@ -1,0 +1,482 @@
+
+Running 34 tests using 1 worker
+
+node : (node:15040) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+At line:2 char:1
++ node 'E:\opencode\qa-playground\e2e\node_modules\@playwright\test\cli ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ((node:15040) Wa... env being set.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  1 [chrome] ظ║ tests\auth.spec.js:13:3 ظ║ Authentication and session ظ║ TC-01 valid login redirects to inventory (5.8s)
+  ok  2 [chrome] ظ║ tests\auth.spec.js:21:3 ظ║ Authentication and session ظ║ TC-02 invalid credentials are rejected (2.8s)
+  ok  3 [chrome] ظ║ tests\auth.spec.js:32:3 ظ║ Authentication and session ظ║ TC-03 unknown username is rejected (2.5s)
+  ok  4 [chrome] ظ║ tests\auth.spec.js:43:3 ظ║ Authentication and session ظ║ TC-04 empty username is rejected (2.5s)
+  ok  5 [chrome] ظ║ tests\auth.spec.js:53:3 ظ║ Authentication and session ظ║ TC-05 empty password is rejected (2.5s)
+  ok  6 [chrome] ظ║ tests\auth.spec.js:63:3 ظ║ Authentication and session ظ║ TC-06 locked-out user is rejected (2.6s)
+  ok  7 [chrome] ظ║ tests\auth.spec.js:74:3 ظ║ Authentication and session ظ║ TC-07 logout and protected-route redirect (3.9s)
+  ok  8 [chrome] ظ║ tests\cart.spec.js:22:3 ظ║ Shopping cart and session state ظ║ TC-15/TC-16 add single and multiple products (4.9s)
+  ok  9 [chrome] ظ║ tests\cart.spec.js:48:3 ظ║ Shopping cart and session state ظ║ TC-17 remove one product from cart (5.1s)
+  ok 10 [chrome] ظ║ tests\cart.spec.js:62:3 ظ║ Shopping cart and session state ظ║ TC-18 cart prices, quantities, and descriptions match catalog (2.7s)
+  ok 11 [chrome] ظ║ tests\cart.spec.js:81:3 ظ║ Shopping cart and session state ظ║ TC-19 cart survives page reload (3.1s)
+  ok 12 [chrome] ظ║ tests\cart.spec.js:94:3 ظ║ Shopping cart and session state ظ║ TC-20 cart state persists through product details and back (2.5s)
+  x  13 [chrome] ظ║ tests\cart.spec.js:112:3 ظ║ Shopping cart and session state ظ║ TC-21 Reset App State restores Add to cart button immediately (8.6s)
+(node:9656) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 14 [chrome] ظ║ tests\cart.spec.js:132:3 ظ║ Shopping cart and session state ظ║ TC-22 Continue Shopping returns to inventory with cart intact (4.7s)
+  x  15 [chrome] ظ║ tests\cart.spec.js:145:3 ظ║ Shopping cart and session state ظ║ TC-34 cart is isolated between different users (8.6s)
+(node:16556) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 16 [chrome] ظ║ tests\catalog.spec.js:15:3 ظ║ Catalog, sorting, and product details ظ║ TC-08 standard catalog renders six valid products (7.6s)
+  ok 17 [chrome] ظ║ tests\catalog.spec.js:28:3 ظ║ Catalog, sorting, and product details ظ║ TC-09/TC-10 product detail pages match catalog (3.4s)
+  ok 18 [chrome] ظ║ tests\catalog.spec.js:48:5 ظ║ Catalog, sorting, and product details ظ║ TC-11 standard sorting: Name (A to Z) (2.9s)
+  ok 19 [chrome] ظ║ tests\catalog.spec.js:48:5 ظ║ Catalog, sorting, and product details ظ║ TC-12 standard sorting: Name (Z to A) (2.7s)
+  ok 20 [chrome] ظ║ tests\catalog.spec.js:48:5 ظ║ Catalog, sorting, and product details ظ║ TC-13 standard sorting: Price (low to high) (4.4s)
+  ok 21 [chrome] ظ║ tests\catalog.spec.js:48:5 ظ║ Catalog, sorting, and product details ظ║ TC-14 standard sorting: Price (high to low) (4.9s)
+  x  22 [chrome] ظ║ tests\catalog.spec.js:58:3 ظ║ Catalog, sorting, and product details ظ║ TC-32 problem_user product images are valid and product-specific (3.0s)
+(node:13372) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  x  23 [chrome] ظ║ tests\catalog.spec.js:71:3 ظ║ Catalog, sorting, and product details ظ║ TC-33 problem_user sorting reorders products (4.9s)
+(node:7288) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  x  24 [chrome] ظ║ tests\catalog.spec.js:83:3 ظ║ Catalog, sorting, and product details ظ║ TC-36 visual_user prices match baseline catalog (3.8s)
+(node:15492) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 25 [chrome] ظ║ tests\checkout.spec.js:49:5 ظ║ Checkout, order totals, and confirmation ظ║ TC-23 required-field validation: all fields empty (4.6s)
+  ok 26 [chrome] ظ║ tests\checkout.spec.js:49:5 ظ║ Checkout, order totals, and confirmation ظ║ TC-24 required-field validation: last name missing (4.7s)
+  ok 27 [chrome] ظ║ tests\checkout.spec.js:49:5 ظ║ Checkout, order totals, and confirmation ظ║ TC-25 required-field validation: postal code missing (2.4s)
+  x  28 [chrome] ظ║ tests\checkout.spec.js:67:3 ظ║ Checkout, order totals, and confirmation ظ║ TC-26 whitespace-only customer information is rejected (7.5s)
+(node:10088) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 29 [chrome] ظ║ tests\checkout.spec.js:82:3 ظ║ Checkout, order totals, and confirmation ظ║ TC-27 valid customer information advances to overview (4.7s)
+  ok 30 [chrome] ظ║ tests\checkout.spec.js:95:5 ظ║ Checkout, order totals, and confirmation ظ║ TC-28 overview items and 2-item totals (4.5s)
+  ok 31 [chrome] ظ║ tests\checkout.spec.js:95:5 ظ║ Checkout, order totals, and confirmation ظ║ TC-29 overview items and 3-item totals (2.8s)
+  ok 32 [chrome] ظ║ tests\checkout.spec.js:116:3 ظ║ Checkout, order totals, and confirmation ظ║ TC-30 Finish shows confirmation and clears the cart (2.7s)
+  x  33 [chrome] ظ║ tests\checkout.spec.js:139:3 ظ║ Checkout, order totals, and confirmation ظ║ TC-31 empty cart cannot proceed to checkout (7.2s)
+(node:14584) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  x  34 [chrome] ظ║ tests\checkout.spec.js:150:3 ظ║ Checkout, order totals, and confirmation ظ║ TC-35 error_user checkout information, Last Name retention, and Finish (15.6s)
+
+
+  1) [chrome] ظ║ tests\cart.spec.js:112:3 ظ║ Shopping cart and session state ظ║ TC-21 Reset App State restores Add to cart button immediately 
+
+    Error: Product button must change to "Add to cart" immediately after Reset App State (DEF-01)
+
+    expect(locator).toHaveText(expected) failed
+
+    Locator:  locator('[data-test="inventory-item"]').first().locator('button')
+    Expected: "Add to cart"
+    Received: "Remove"
+    Timeout:  5000ms
+
+    Call log:
+      - Product button must change to "Add to cart" immediately after Reset App State (DEF-01) locator('[data-test="inventory-item"]').first().locator('button') with timeout 5000ms
+      - waiting for locator('[data-test="inventory-item"]').first().locator('button')
+        14 ├ù locator resolved to <button id="remove-sauce-labs-backpack" name="remove-sauce-labs-backpack" data-test="remove-sauce-labs-backpack" class="btn btn_secondary btn_small btn_inventory ">Remove</button>
+           - unexpected value "Remove"
+
+
+      127 |       firstProductButton,
+      128 |       'Product button must change to "Add to cart" immediately after Reset App State (DEF-01)'
+    > 129 |     ).toHaveText('Add to cart');
+          |       ^
+      130 |   });
+      131 |
+      132 |   test('TC-22 Continue Shopping returns to inventory with cart intact', async ({ page }) => {
+        at E:\opencode\facebook-signup-qa\saucedemo-qa\tests\cart.spec.js:129:7
+
+    attachment #1: screenshot (image/png) ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤
+    test-results\artifacts\cart-Shopping-cart-and-ses-c58c7--to-cart-button-immediately-chrome\test-failed-1.png
+    ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤
+
+    attachment #2: video (video/webm) ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤
+    test-results\artifacts\cart-Shopping-cart-and-ses-c58c7--to-cart-button-immediately-chrome\video.webm
+    ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤
+
+    Error Context: test-results\artifacts\cart-Shopping-cart-and-ses-c58c7--to-cart-button-immediately-chrome\error-context.md
+
+    attachment #4: trace (application/zip) ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤
+    test-results\artifacts\cart-Shopping-cart-and-ses-c58c7--to-cart-button-immediately-chrome\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\artifacts\cart-Shopping-cart-and-ses-c58c7--to-cart-button-immediately-chrome\trace.zip
+
+    ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤
+
+  2) [chrome] ظ║ tests\cart.spec.js:145:3 ظ║ Shopping cart and session state ظ║ TC-34 cart is isolated between different users 
+
+    Error: problem_user must not inherit standard_user cart badge after logout/login (DEF-06)
+
+    expect(locator).toHaveCount(expected) failed
+
+    Locator:  locator('.shopping_cart_badge')
+    Expected: 0
+    Received: 1
+    Timeout:  5000ms
+
+    Call log:
+      - problem_user must not inherit standard_user cart badge after logout/login (DEF-06) locator('.shopping_cart_badge') with timeout 5000ms
+      - waiting for locator('.shopping_cart_badge')
+        14 ├ù locator resolved to 1 element
+           - unexpected value "1"
+
+
+      155 |       page.locator('.shopping_cart_badge'),
+      156 |       'problem_user must not inherit standard_user cart badge after logout/login (DEF-06)'
+    > 157 |     ).toHaveCount(0);
+          |       ^
+      158 |     await expect
+      159 |       .poll(() => cartStorage(page))
+      160 |       .toBeNull();
+        at E:\opencode\facebook-signup-qa\saucedemo-qa\tests\cart.spec.js:157:7
+
+    attachment #1: screenshot (image/png) ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤
+    test-results\artifacts\cart-Shopping-cart-and-ses-38bb3-ted-between-different-users-chrome\test-failed-1.png
+    ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤
+
+    attachment #2: video (video/webm) ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤
+    test-results\artifacts\cart-Shopping-cart-and-ses-38bb3-ted-between-different-users-chrome\video.webm
+    ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤
+
+    Error Context: test-results\artifacts\cart-Shopping-cart-and-ses-38bb3-ted-between-different-users-chrome\error-context.md
+
+    attachment #4: trace (application/zip) ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤
+    test-results\artifacts\cart-Shopping-cart-and-ses-38bb3-ted-between-different-users-chrome\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\artifacts\cart-Shopping-cart-and-ses-38bb3-ted-between-different-users-chrome\trace.zip
+
+    ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤
+
+  3) [chrome] ظ║ tests\catalog.spec.js:58:3 ظ║ Catalog, sorting, and product details ظ║ TC-32 problem_user product images are valid and product-specific 
+
+    Error: problem_user product images must not use the 404 placeholder
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  -  1
+    + Received  + 26
+
+    - Array []
+    + Array [
+    +   Object {
+    +     "name": "Sauce Labs Backpack",
+    +     "src": "/assets/sl-404-Cq1a9k9X.jpg",
+    +   },
+    +   Object {
+    +     "name": "Sauce Labs Bike Light",
+    +     "src": "/assets/sl-404-Cq1a9k9X.jpg",
+    +   },
+    +   Object {
+    +     "name": "Sauce Labs Bolt T-Shirt",
+    +     "src": "/assets/sl-404-Cq1a9k9X.jpg",
+    +   },
+    +   Object {
+    +     "name": "Sauce Labs Fleece Jacket",
+    +     "src": "/assets/sl-404-Cq1a9k9X.jpg",
+    +   },
+    +   Object {
+    +     "name": "Sauce Labs Onesie",
+    +     "src": "/assets/sl-404-Cq1a9k9X.jpg",
+    +   },
+    +   Object {
+    +     "name": "Test.allTheThings() T-Shirt (Red)",
+    +     "src": "/assets/sl-404-Cq1a9k9X.jpg",
+    +   },
+    + ]
+
+      64 |       products.filter((p) => p.imgSrc.includes('404')).map((p) => ({ name: p.name, src: p.imgSrc })),
+      65 |       'problem_user product images must not use the 404 placeholder'
+    > 66 |     ).toEqual([]);
+         |       ^
+      67 |     expect(products.every((p) => p.imgNaturalWidth > 0)).toBe(true);
+      68 |     expect(new Set(products.map((p) => p.imgSrc)).size).toBe(6);
+      69 |   });
+        at E:\opencode\facebook-signup-qa\saucedemo-qa\tests\catalog.spec.js:66:7
+
+    attachment #1: screenshot (image/png) ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤
+    test-results\artifacts\catalog-Catalog-sorting-an-b3452--valid-and-product-specific-chrome\test-failed-1.png
+    ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤
+
+    attachment #2: video (video/webm) ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤
+    test-results\artifacts\catalog-Catalog-sorting-an-b3452--valid-and-product-specific-chrome\video.webm
+    ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤
+
+    Error Context: test-results\artifacts\catalog-Catalog-sorting-an-b3452--valid-and-product-specific-chrome\error-context.md
+
+    attachment #4: trace (application/zip) ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤
+    test-results\artifacts\catalog-Catalog-sorting-an-b3452--valid-and-product-specific-chrome\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\artifacts\catalog-Catalog-sorting-an-b3452--valid-and-product-specific-chrome\trace.zip
+
+    ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤
+
+  4) [chrome] ظ║ tests\catalog.spec.js:71:3 ظ║ Catalog, sorting, and product details ظ║ TC-33 problem_user sorting reorders products 
+
+    Error: problem_user sorting failed for Name (Z to A) (za)
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 5
+    + Received  + 5
+
+      Array [
+    -   "Test.allTheThings() T-Shirt (Red)",
+    -   "Sauce Labs Onesie",
+    -   "Sauce Labs Fleece Jacket",
+    -   "Sauce Labs Bolt T-Shirt",
+    -   "Sauce Labs Bike Light",
+        "Sauce Labs Backpack",
+    +   "Sauce Labs Bike Light",
+    +   "Sauce Labs Bolt T-Shirt",
+    +   "Sauce Labs Fleece Jacket",
+    +   "Sauce Labs Onesie",
+    +   "Test.allTheThings() T-Shirt (Red)",
+      ]
+
+      75 |       await page.locator(SORT_SELECTOR).selectOption(sortCase.value);
+      76 |       const actualNames = (await readInventory(page)).map((p) => p.name);
+    > 77 |       expect(actualNames, `problem_user sorting failed for ${sortCase.label} (${sortCase.value})`).toEqual(
+         |                                                                                                    ^
+      78 |         sortCase.expectedNames
+      79 |       );
+      80 |     }
+        at E:\opencode\facebook-signup-qa\saucedemo-qa\tests\catalog.spec.js:77:100
+
+    attachment #1: screenshot (image/png) ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤
+    test-results\artifacts\catalog-Catalog-sorting-an-5a1bd-r-sorting-reorders-products-chrome\test-failed-1.png
+    ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤
+
+    attachment #2: video (video/webm) ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤
+    test-results\artifacts\catalog-Catalog-sorting-an-5a1bd-r-sorting-reorders-products-chrome\video.webm
+    ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤
+
+    Error Context: test-results\artifacts\catalog-Catalog-sorting-an-5a1bd-r-sorting-reorders-products-chrome\error-context.md
+
+    attachment #4: trace (application/zip) ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤
+    test-results\artifacts\catalog-Catalog-sorting-an-5a1bd-r-sorting-reorders-products-chrome\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\artifacts\catalog-Catalog-sorting-an-5a1bd-r-sorting-reorders-products-chrome\trace.zip
+
+    ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤
+
+  5) [chrome] ظ║ tests\catalog.spec.js:83:3 ظ║ Catalog, sorting, and product details ظ║ TC-36 visual_user prices match baseline catalog 
+
+    Error: visual_user displayed prices should match standard_user baseline
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 6
+    + Received  + 6
+
+      Object {
+    -   "Sauce Labs Backpack": "$29.99",
+    -   "Sauce Labs Bike Light": "$9.99",
+    -   "Sauce Labs Bolt T-Shirt": "$15.99",
+    -   "Sauce Labs Fleece Jacket": "$49.99",
+    -   "Sauce Labs Onesie": "$7.99",
+    -   "Test.allTheThings() T-Shirt (Red)": "$15.99",
+    +   "Sauce Labs Backpack": "$40.9",
+    +   "Sauce Labs Bike Light": "$51.61",
+    +   "Sauce Labs Bolt T-Shirt": "$32.02",
+    +   "Sauce Labs Fleece Jacket": "$60.98",
+    +   "Sauce Labs Onesie": "$33.41",
+    +   "Test.allTheThings() T-Shirt (Red)": "$71.96",
+      }
+
+      90 |     const actualByProduct = Object.fromEntries(products.map((p) => [p.name, p.price]));
+      91 |
+    > 92 |     expect(actualByProduct, 'visual_user displayed prices should match standard_user baseline').toEqual(
+         |                                                                                                 ^
+      93 |       expectedByBaseline
+      94 |     );
+      95 |   });
+        at E:\opencode\facebook-signup-qa\saucedemo-qa\tests\catalog.spec.js:92:97
+
+    attachment #1: screenshot (image/png) ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤
+    test-results\artifacts\catalog-Catalog-sorting-an-9e367-ices-match-baseline-catalog-chrome\test-failed-1.png
+    ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤
+
+    attachment #2: video (video/webm) ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤
+    test-results\artifacts\catalog-Catalog-sorting-an-9e367-ices-match-baseline-catalog-chrome\video.webm
+    ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤
+
+    Error Context: test-results\artifacts\catalog-Catalog-sorting-an-9e367-ices-match-baseline-catalog-chrome\error-context.md
+
+    attachment #4: trace (application/zip) ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤
+    test-results\artifacts\catalog-Catalog-sorting-an-9e367-ices-match-baseline-catalog-chrome\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\artifacts\catalog-Catalog-sorting-an-9e367-ices-match-baseline-catalog-chrome\trace.zip
+
+    ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤
+
+  6) [chrome] ظ║ tests\checkout.spec.js:67:3 ظ║ Checkout, order totals, and confirmation ظ║ TC-26 whitespace-only customer information is rejected 
+
+    Error: Whitespace-only customer fields must be rejected and stay on step 1 (DEF-02)
+
+    expect(page).toHaveURL(expected) failed
+
+    Expected pattern: /\/checkout-step-one\.html$/
+    Received string:  "https://www.saucedemo.com/checkout-step-two.html"
+    Timeout: 5000ms
+
+    Call log:
+      - Whitespace-only customer fields must be rejected and stay on step 1 (DEF-02) with timeout 5000ms
+        14 ├ù locator resolved to <html lang="en">ظخ</html>
+           - unexpected value "https://www.saucedemo.com/checkout-step-two.html"
+
+
+      76 |       page,
+      77 |       'Whitespace-only customer fields must be rejected and stay on step 1 (DEF-02)'
+    > 78 |     ).toHaveURL(/\/checkout-step-one\.html$/);
+         |       ^
+      79 |     await expect(page.locator('[data-test="error"]')).toBeVisible();
+      80 |   });
+      81 |
+        at E:\opencode\facebook-signup-qa\saucedemo-qa\tests\checkout.spec.js:78:7
+
+    attachment #1: screenshot (image/png) ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤
+    test-results\artifacts\checkout-Checkout-order-to-6a45d-mer-information-is-rejected-chrome\test-failed-1.png
+    ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤
+
+    attachment #2: video (video/webm) ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤
+    test-results\artifacts\checkout-Checkout-order-to-6a45d-mer-information-is-rejected-chrome\video.webm
+    ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤
+
+    Error Context: test-results\artifacts\checkout-Checkout-order-to-6a45d-mer-information-is-rejected-chrome\error-context.md
+
+    attachment #4: trace (application/zip) ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤
+    test-results\artifacts\checkout-Checkout-order-to-6a45d-mer-information-is-rejected-chrome\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\artifacts\checkout-Checkout-order-to-6a45d-mer-information-is-rejected-chrome\trace.zip
+
+    ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤
+
+  7) [chrome] ظ║ tests\checkout.spec.js:139:3 ظ║ Checkout, order totals, and confirmation ظ║ TC-31 empty cart cannot proceed to checkout 
+
+    Error: Checkout must be blocked for an empty cart; a $0 order is possible when it is enabled (DEF-03)
+
+    expect(locator).toBeDisabled() failed
+
+    Locator:  locator('[data-test="checkout"]')
+    Expected: disabled
+    Received: enabled
+    Timeout:  5000ms
+
+    Call log:
+      - Checkout must be blocked for an empty cart; a $0 order is possible when it is enabled (DEF-03) locator('[data-test="checkout"]') with timeout 5000ms
+      - waiting for locator('[data-test="checkout"]')
+        14 ├ù locator resolved to <button id="checkout" name="checkout" data-test="checkout" class="btn btn_action btn_medium checkout_button ">Checkout</button>
+           - unexpected value "enabled"
+
+
+      145 |       page.locator('[data-test="checkout"]'),
+      146 |       'Checkout must be blocked for an empty cart; a $0 order is possible when it is enabled (DEF-03)'
+    > 147 |     ).toBeDisabled();
+          |       ^
+      148 |   });
+      149 |
+      150 |   test('TC-35 error_user checkout information, Last Name retention, and Finish', async ({ page }) => {
+        at E:\opencode\facebook-signup-qa\saucedemo-qa\tests\checkout.spec.js:147:7
+
+    attachment #1: screenshot (image/png) ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤
+    test-results\artifacts\checkout-Checkout-order-to-8d8bf--cannot-proceed-to-checkout-chrome\test-failed-1.png
+    ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤
+
+    attachment #2: video (video/webm) ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤
+    test-results\artifacts\checkout-Checkout-order-to-8d8bf--cannot-proceed-to-checkout-chrome\video.webm
+    ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤
+
+    Error Context: test-results\artifacts\checkout-Checkout-order-to-8d8bf--cannot-proceed-to-checkout-chrome\error-context.md
+
+    attachment #4: trace (application/zip) ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤
+    test-results\artifacts\checkout-Checkout-order-to-8d8bf--cannot-proceed-to-checkout-chrome\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\artifacts\checkout-Checkout-order-to-8d8bf--cannot-proceed-to-checkout-chrome\trace.zip
+
+    ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤
+
+  8) [chrome] ظ║ tests\checkout.spec.js:150:3 ظ║ Checkout, order totals, and confirmation ظ║ TC-35 error_user checkout information, Last Name retention, and Finish 
+
+    Error: error_user Last Name field must retain typed input "Tester" (DEF-07)
+
+    expect(locator).toHaveValue(expected) failed
+
+    Locator:  locator('[data-test="lastName"]')
+    Expected: "Tester"
+    Received: ""
+    Timeout:  5000ms
+
+    Call log:
+      - error_user Last Name field must retain typed input "Tester" (DEF-07) locator('[data-test="lastName"]') with timeout 5000ms
+      - waiting for locator('[data-test="lastName"]')
+        14 ├ù locator resolved to <input value="" type="text" id="last-name" name="lastName" autocorrect="off" data-test="lastName" autocapitalize="none" aria-label="Last Name" placeholder="Last Name" class="input_error form_input"/>
+           - unexpected value ""
+
+
+      162 |         'error_user Last Name field must retain typed input "Tester" (DEF-07)'
+      163 |       )
+    > 164 |       .toHaveValue('Tester');
+          |        ^
+      165 |
+      166 |     await page.locator('[data-test="continue"]').click();
+      167 |     await expect(page).toHaveURL(/\/checkout-step-two\.html$/);
+        at E:\opencode\facebook-signup-qa\saucedemo-qa\tests\checkout.spec.js:164:8
+
+    Error: error_user Finish must navigate to the order confirmation page (DEF-08)
+
+    expect(page).toHaveURL(expected) failed
+
+    Expected pattern: /\/checkout-complete\.html$/
+    Received string:  "https://www.saucedemo.com/checkout-step-two.html"
+    Timeout: 4000ms
+
+    Call log:
+      - error_user Finish must navigate to the order confirmation page (DEF-08) with timeout 4000ms
+        12 ├ù locator resolved to <html lang="en">ظخ</html>
+           - unexpected value "https://www.saucedemo.com/checkout-step-two.html"
+
+
+      171 |       page,
+      172 |       'error_user Finish must navigate to the order confirmation page (DEF-08)'
+    > 173 |     ).toHaveURL(/\/checkout-complete\.html$/, { timeout: 4000 });
+          |       ^
+      174 |   });
+      175 | });
+      176 |
+        at E:\opencode\facebook-signup-qa\saucedemo-qa\tests\checkout.spec.js:173:7
+
+    attachment #1: screenshot (image/png) ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤
+    test-results\artifacts\checkout-Checkout-order-to-5104c-t-Name-retention-and-Finish-chrome\test-failed-1.png
+    ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤
+
+    attachment #2: video (video/webm) ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤
+    test-results\artifacts\checkout-Checkout-order-to-5104c-t-Name-retention-and-Finish-chrome\video.webm
+    ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤
+
+    Error Context: test-results\artifacts\checkout-Checkout-order-to-5104c-t-Name-retention-and-Finish-chrome\error-context.md
+
+    attachment #4: trace (application/zip) ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤
+    test-results\artifacts\checkout-Checkout-order-to-5104c-t-Name-retention-and-Finish-chrome\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\artifacts\checkout-Checkout-order-to-5104c-t-Name-retention-and-Finish-chrome\trace.zip
+
+    ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤ظ¤
+
+  8 failed
+    [chrome] ظ║ tests\cart.spec.js:112:3 ظ║ Shopping cart and session state ظ║ TC-21 Reset App State restores Add to cart button immediately 
+    [chrome] ظ║ tests\cart.spec.js:145:3 ظ║ Shopping cart and session state ظ║ TC-34 cart is isolated between different users 
+    [chrome] ظ║ tests\catalog.spec.js:58:3 ظ║ Catalog, sorting, and product details ظ║ TC-32 problem_user product images are valid and product-specific 
+    [chrome] ظ║ tests\catalog.spec.js:71:3 ظ║ Catalog, sorting, and product details ظ║ TC-33 problem_user sorting reorders products 
+    [chrome] ظ║ tests\catalog.spec.js:83:3 ظ║ Catalog, sorting, and product details ظ║ TC-36 visual_user prices match baseline catalog 
+    [chrome] ظ║ tests\checkout.spec.js:67:3 ظ║ Checkout, order totals, and confirmation ظ║ TC-26 whitespace-only customer information is rejected 
+    [chrome] ظ║ tests\checkout.spec.js:139:3 ظ║ Checkout, order totals, and confirmation ظ║ TC-31 empty cart cannot proceed to checkout 
+    [chrome] ظ║ tests\checkout.spec.js:150:3 ظ║ Checkout, order totals, and confirmation ظ║ TC-35 error_user checkout information, Last Name retention, and Finish 
+  26 passed (2.9m)

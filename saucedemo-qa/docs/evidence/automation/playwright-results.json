@@ -1,0 +1,1720 @@
+{
+  "config": {
+    "argv": [
+      "E:\\Program Files\\nodejs\\node.exe",
+      "E:\\opencode\\qa-playground\\e2e\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "--config",
+      "E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\playwright.config.js"
+    ],
+    "configFile": "E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\playwright.config.js",
+    "rootDir": "E:/opencode/facebook-signup-qa/saucedemo-qa/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "E:/opencode/facebook-signup-qa/saucedemo-qa/test-results/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chrome",
+        "name": "chrome",
+        "testDir": "E:/opencode/facebook-signup-qa/saucedemo-qa/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\test-results\\artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "chrome",
+        "testDir": "E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\tests",
+        "snapshotDir": "E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "https://www.saucedemo.com",
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "video": "retain-on-failure",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium",
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "channel": "chrome"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "webServer": [],
+        "__projectId": "chrome"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "playwright-report",
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test-results/results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.66.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "auth.spec.js",
+      "file": "auth.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Authentication and session",
+          "file": "auth.spec.js",
+          "line": 12,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-01 valid login redirects to inventory",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chrome",
+                  "projectName": "chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5765,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-31T10:55:45.128Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d5ed79a6b333c2ba7209-79c01e201e507be19aa4",
+              "file": "auth.spec.js",
+              "line": 13,
+              "column": 3
+            },
+            {
+              "title": "TC-02 invalid credentials are rejected",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chrome",
+                  "projectName": "chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2755,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-31T10:55:51.467Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d5ed79a6b333c2ba7209-99eb25ee2399c43b4e81",
+              "file": "auth.spec.js",
+              "line": 21,
+              "column": 3
+            },
+            {
+              "title": "TC-03 unknown username is rejected",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chrome",
+                  "projectName": "chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2464,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-31T10:55:54.230Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d5ed79a6b333c2ba7209-c4995d6e690f650a529e",
+              "file": "auth.spec.js",
+              "line": 32,
+              "column": 3
+            },
+            {
+              "title": "TC-04 empty username is rejected",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chrome",
+                  "projectName": "chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2481,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-31T10:55:56.706Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d5ed79a6b333c2ba7209-a220728937c0c812bc13",
+              "file": "auth.spec.js",
+              "line": 43,
+              "column": 3
+            },
+            {
+              "title": "TC-05 empty password is rejected",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chrome",
+                  "projectName": "chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2458,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-31T10:55:59.194Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d5ed79a6b333c2ba7209-fa0f9726485907c763d4",
+              "file": "auth.spec.js",
+              "line": 53,
+              "column": 3
+            },
+            {
+              "title": "TC-06 locked-out user is rejected",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chrome",
+                  "projectName": "chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2600,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-31T10:56:01.658Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d5ed79a6b333c2ba7209-4c906e075ff4c25d913a",
+              "file": "auth.spec.js",
+              "line": 63,
+              "column": 3
+            },
+            {
+              "title": "TC-07 logout and protected-route redirect",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chrome",
+                  "projectName": "chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3918,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-31T10:56:04.265Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d5ed79a6b333c2ba7209-e2548f90f2d6744faa22",
+              "file": "auth.spec.js",
+              "line": 74,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "cart.spec.js",
+      "file": "cart.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Shopping cart and session state",
+          "file": "cart.spec.js",
+          "line": 21,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-15/TC-16 add single and multiple products",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chrome",
+                  "projectName": "chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4896,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-31T10:56:08.202Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "ceb0bea1dd12be5aadb7-7a6d715e360fb311a57b",
+              "file": "cart.spec.js",
+              "line": 22,
+              "column": 3
+            },
+            {
+              "title": "TC-17 remove one product from cart",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chrome",
+                  "projectName": "chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5069,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-31T10:56:13.110Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "ceb0bea1dd12be5aadb7-07cf5773edff98faf6ef",
+              "file": "cart.spec.js",
+              "line": 48,
+              "column": 3
+            },
+            {
+              "title": "TC-18 cart prices, quantities, and descriptions match catalog",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chrome",
+                  "projectName": "chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2703,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-31T10:56:18.186Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "ceb0bea1dd12be5aadb7-83dd03d86f1211b1435b",
+              "file": "cart.spec.js",
+              "line": 62,
+              "column": 3
+            },
+            {
+              "title": "TC-19 cart survives page reload",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chrome",
+                  "projectName": "chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3135,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-31T10:56:20.900Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "ceb0bea1dd12be5aadb7-cc52a0b032d99ef9d270",
+              "file": "cart.spec.js",
+              "line": 81,
+              "column": 3
+            },
+            {
+              "title": "TC-20 cart state persists through product details and back",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chrome",
+                  "projectName": "chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2520,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-31T10:56:24.043Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "ceb0bea1dd12be5aadb7-c776083a3f6354c54774",
+              "file": "cart.spec.js",
+              "line": 94,
+              "column": 3
+            },
+            {
+              "title": "TC-21 Reset App State restores Add to cart button immediately",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chrome",
+                  "projectName": "chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 8639,
+                      "error": {
+                        "message": "Error: Product button must change to \"Add to cart\" immediately after Reset App State (DEF-01)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('[data-test=\"inventory-item\"]').first().locator('button')\nExpected: \u001b[32m\"Add to cart\"\u001b[39m\nReceived: \u001b[31m\"Remove\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Product button must change to \"Add to cart\" immediately after Reset App State (DEF-01) locator('[data-test=\"inventory-item\"]').first().locator('button') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-test=\"inventory-item\"]').first().locator('button')\u001b[22m\n\u001b[2m    14 × locator resolved to <button id=\"remove-sauce-labs-backpack\" name=\"remove-sauce-labs-backpack\" data-test=\"remove-sauce-labs-backpack\" class=\"btn btn_secondary btn_small btn_inventory \">Remove</button>\u001b[22m\n\u001b[2m       - unexpected value \"Remove\"\u001b[22m\n",
+                        "stack": "Error: Product button must change to \"Add to cart\" immediately after Reset App State (DEF-01)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('[data-test=\"inventory-item\"]').first().locator('button')\nExpected: \u001b[32m\"Add to cart\"\u001b[39m\nReceived: \u001b[31m\"Remove\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Product button must change to \"Add to cart\" immediately after Reset App State (DEF-01) locator('[data-test=\"inventory-item\"]').first().locator('button') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-test=\"inventory-item\"]').first().locator('button')\u001b[22m\n\u001b[2m    14 × locator resolved to <button id=\"remove-sauce-labs-backpack\" name=\"remove-sauce-labs-backpack\" data-test=\"remove-sauce-labs-backpack\" class=\"btn btn_secondary btn_small btn_inventory \">Remove</button>\u001b[22m\n\u001b[2m       - unexpected value \"Remove\"\u001b[22m\n\n    at E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\tests\\cart.spec.js:129:7",
+                        "location": {
+                          "file": "E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\tests\\cart.spec.js",
+                          "column": 7,
+                          "line": 129
+                        },
+                        "snippet": " \u001b[90m 127 |\u001b[39m       firstProductButton\u001b[33m,\u001b[39m\n \u001b[90m 128 |\u001b[39m       \u001b[32m'Product button must change to \"Add to cart\" immediately after Reset App State (DEF-01)'\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 129 |\u001b[39m     )\u001b[33m.\u001b[39mtoHaveText(\u001b[32m'Add to cart'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 130 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 131 |\u001b[39m\n \u001b[90m 132 |\u001b[39m   test(\u001b[32m'TC-22 Continue Shopping returns to inventory with cart intact'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\tests\\cart.spec.js",
+                            "column": 7,
+                            "line": 129
+                          },
+                          "message": "Error: Product button must change to \"Add to cart\" immediately after Reset App State (DEF-01)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('[data-test=\"inventory-item\"]').first().locator('button')\nExpected: \u001b[32m\"Add to cart\"\u001b[39m\nReceived: \u001b[31m\"Remove\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Product button must change to \"Add to cart\" immediately after Reset App State (DEF-01) locator('[data-test=\"inventory-item\"]').first().locator('button') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-test=\"inventory-item\"]').first().locator('button')\u001b[22m\n\u001b[2m    14 × locator resolved to <button id=\"remove-sauce-labs-backpack\" name=\"remove-sauce-labs-backpack\" data-test=\"remove-sauce-labs-backpack\" class=\"btn btn_secondary btn_small btn_inventory \">Remove</button>\u001b[22m\n\u001b[2m       - unexpected value \"Remove\"\u001b[22m\n\n\n  127 |       firstProductButton,\n  128 |       'Product button must change to \"Add to cart\" immediately after Reset App State (DEF-01)'\n> 129 |     ).toHaveText('Add to cart');\n      |       ^\n  130 |   });\n  131 |\n  132 |   test('TC-22 Continue Shopping returns to inventory with cart intact', async ({ page }) => {\n    at E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\tests\\cart.spec.js:129:7"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-31T10:56:26.567Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\test-results\\artifacts\\cart-Shopping-cart-and-ses-c58c7--to-cart-button-immediately-chrome\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\test-results\\artifacts\\cart-Shopping-cart-and-ses-c58c7--to-cart-button-immediately-chrome\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\test-results\\artifacts\\cart-Shopping-cart-and-ses-c58c7--to-cart-button-immediately-chrome\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\test-results\\artifacts\\cart-Shopping-cart-and-ses-c58c7--to-cart-button-immediately-chrome\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\tests\\cart.spec.js",
+                        "column": 7,
+                        "line": 129
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "ceb0bea1dd12be5aadb7-4a416a6afc8b70bd1d60",
+              "file": "cart.spec.js",
+              "line": 112,
+              "column": 3
+            },
+            {
+              "title": "TC-22 Continue Shopping returns to inventory with cart intact",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chrome",
+                  "projectName": "chrome",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4693,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-31T10:56:36.502Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "ceb0bea1dd12be5aadb7-91ae0738336966669edc",
+              "file": "cart.spec.js",
+              "line": 132,
+              "column": 3
+            },
+            {
+              "title": "TC-34 cart is isolated between different users",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chrome",
+                  "projectName": "chrome",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 8622,
+                      "error": {
+                        "message": "Error: problem_user must not inherit standard_user cart badge after logout/login (DEF-06)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('.shopping_cart_badge')\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m1\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - problem_user must not inherit standard_user cart badge after logout/login (DEF-06) locator('.shopping_cart_badge') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('.shopping_cart_badge')\u001b[22m\n\u001b[2m    14 × locator resolved to 1 element\u001b[22m\n\u001b[2m       - unexpected value \"1\"\u001b[22m\n",
+                        "stack": "Error: problem_user must not inherit standard_user cart badge after logout/login (DEF-06)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('.shopping_cart_badge')\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m1\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - problem_user must not inherit standard_user cart badge after logout/login (DEF-06) locator('.shopping_cart_badge') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('.shopping_cart_badge')\u001b[22m\n\u001b[2m    14 × locator resolved to 1 element\u001b[22m\n\u001b[2m       - unexpected value \"1\"\u001b[22m\n\n    at E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\tests\\cart.spec.js:157:7",
+                        "location": {
+                          "file": "E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\tests\\cart.spec.js",
+                          "column": 7,
+                          "line": 157
+                        },
+                        "snippet": " \u001b[90m 155 |\u001b[39m       page\u001b[33m.\u001b[39mlocator(\u001b[32m'.shopping_cart_badge'\u001b[39m)\u001b[33m,\u001b[39m\n \u001b[90m 156 |\u001b[39m       \u001b[32m'problem_user must not inherit standard_user cart badge after logout/login (DEF-06)'\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 157 |\u001b[39m     )\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 158 |\u001b[39m     \u001b[36mawait\u001b[39m expect\n \u001b[90m 159 |\u001b[39m       \u001b[33m.\u001b[39mpoll(() \u001b[33m=>\u001b[39m cartStorage(page))\n \u001b[90m 160 |\u001b[39m       \u001b[33m.\u001b[39mtoBeNull()\u001b[33m;\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\tests\\cart.spec.js",
+                            "column": 7,
+                            "line": 157
+                          },
+                          "message": "Error: problem_user must not inherit standard_user cart badge after logout/login (DEF-06)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('.shopping_cart_badge')\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m1\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - problem_user must not inherit standard_user cart badge after logout/login (DEF-06) locator('.shopping_cart_badge') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('.shopping_cart_badge')\u001b[22m\n\u001b[2m    14 × locator resolved to 1 element\u001b[22m\n\u001b[2m       - unexpected value \"1\"\u001b[22m\n\n\n  155 |       page.locator('.shopping_cart_badge'),\n  156 |       'problem_user must not inherit standard_user cart badge after logout/login (DEF-06)'\n> 157 |     ).toHaveCount(0);\n      |       ^\n  158 |     await expect\n  159 |       .poll(() => cartStorage(page))\n  160 |       .toBeNull();\n    at E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\tests\\cart.spec.js:157:7"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-31T10:56:41.529Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\test-results\\artifacts\\cart-Shopping-cart-and-ses-38bb3-ted-between-different-users-chrome\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\test-results\\artifacts\\cart-Shopping-cart-and-ses-38bb3-ted-between-different-users-chrome\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\test-results\\artifacts\\cart-Shopping-cart-and-ses-38bb3-ted-between-different-users-chrome\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\test-results\\artifacts\\cart-Shopping-cart-and-ses-38bb3-ted-between-different-users-chrome\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\tests\\cart.spec.js",
+                        "column": 7,
+                        "line": 157
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "ceb0bea1dd12be5aadb7-587538354059d6eda7d2",
+              "file": "cart.spec.js",
+              "line": 145,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "catalog.spec.js",
+      "file": "catalog.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Catalog, sorting, and product details",
+          "file": "catalog.spec.js",
+          "line": 14,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-08 standard catalog renders six valid products",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chrome",
+                  "projectName": "chrome",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 7570,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-31T10:56:51.903Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d4514cd69630520b3123-544d9c15ff88c6c475d5",
+              "file": "catalog.spec.js",
+              "line": 15,
+              "column": 3
+            },
+            {
+              "title": "TC-09/TC-10 product detail pages match catalog",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chrome",
+                  "projectName": "chrome",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3390,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-31T10:56:59.863Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d4514cd69630520b3123-7a45c49cc728035887df",
+              "file": "catalog.spec.js",
+              "line": 28,
+              "column": 3
+            },
+            {
+              "title": "TC-11 standard sorting: Name (A to Z)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chrome",
+                  "projectName": "chrome",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2943,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-31T10:57:03.262Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d4514cd69630520b3123-06ee6e79ab589a3a95f7",
+              "file": "catalog.spec.js",
+              "line": 48,
+              "column": 5
+            },
+            {
+              "title": "TC-12 standard sorting: Name (Z to A)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chrome",
+                  "projectName": "chrome",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2699,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-31T10:57:06.212Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d4514cd69630520b3123-baa86817f918606bc5da",
+              "file": "catalog.spec.js",
+              "line": 48,
+              "column": 5
+            },
+            {
+              "title": "TC-13 standard sorting: Price (low to high)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chrome",
+                  "projectName": "chrome",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4408,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-31T10:57:08.917Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d4514cd69630520b3123-65da42fc9138db1dd664",
+              "file": "catalog.spec.js",
+              "line": 48,
+              "column": 5
+            },
+            {
+              "title": "TC-14 standard sorting: Price (high to low)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chrome",
+                  "projectName": "chrome",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4904,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-31T10:57:13.334Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d4514cd69630520b3123-6b88bb69cd5e8b5cc2d7",
+              "file": "catalog.spec.js",
+              "line": 48,
+              "column": 5
+            },
+            {
+              "title": "TC-32 problem_user product images are valid and product-specific",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chrome",
+                  "projectName": "chrome",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 3005,
+                      "error": {
+                        "message": "Error: problem_user product images must not use the 404 placeholder\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  -  1\u001b[39m\n\u001b[31m+ Received  + 26\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"name\": \"Sauce Labs Backpack\",\u001b[39m\n\u001b[31m+     \"src\": \"/assets/sl-404-Cq1a9k9X.jpg\",\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"name\": \"Sauce Labs Bike Light\",\u001b[39m\n\u001b[31m+     \"src\": \"/assets/sl-404-Cq1a9k9X.jpg\",\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"name\": \"Sauce Labs Bolt T-Shirt\",\u001b[39m\n\u001b[31m+     \"src\": \"/assets/sl-404-Cq1a9k9X.jpg\",\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"name\": \"Sauce Labs Fleece Jacket\",\u001b[39m\n\u001b[31m+     \"src\": \"/assets/sl-404-Cq1a9k9X.jpg\",\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"name\": \"Sauce Labs Onesie\",\u001b[39m\n\u001b[31m+     \"src\": \"/assets/sl-404-Cq1a9k9X.jpg\",\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"name\": \"Test.allTheThings() T-Shirt (Red)\",\u001b[39m\n\u001b[31m+     \"src\": \"/assets/sl-404-Cq1a9k9X.jpg\",\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+ ]\u001b[39m",
+                        "stack": "Error: problem_user product images must not use the 404 placeholder\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  -  1\u001b[39m\n\u001b[31m+ Received  + 26\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"name\": \"Sauce Labs Backpack\",\u001b[39m\n\u001b[31m+     \"src\": \"/assets/sl-404-Cq1a9k9X.jpg\",\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"name\": \"Sauce Labs Bike Light\",\u001b[39m\n\u001b[31m+     \"src\": \"/assets/sl-404-Cq1a9k9X.jpg\",\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"name\": \"Sauce Labs Bolt T-Shirt\",\u001b[39m\n\u001b[31m+     \"src\": \"/assets/sl-404-Cq1a9k9X.jpg\",\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"name\": \"Sauce Labs Fleece Jacket\",\u001b[39m\n\u001b[31m+     \"src\": \"/assets/sl-404-Cq1a9k9X.jpg\",\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"name\": \"Sauce Labs Onesie\",\u001b[39m\n\u001b[31m+     \"src\": \"/assets/sl-404-Cq1a9k9X.jpg\",\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"name\": \"Test.allTheThings() T-Shirt (Red)\",\u001b[39m\n\u001b[31m+     \"src\": \"/assets/sl-404-Cq1a9k9X.jpg\",\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+ ]\u001b[39m\n    at E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\tests\\catalog.spec.js:66:7",
+                        "location": {
+                          "file": "E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\tests\\catalog.spec.js",
+                          "column": 7,
+                          "line": 66
+                        },
+                        "snippet": " \u001b[90m 64 |\u001b[39m       products\u001b[33m.\u001b[39mfilter((p) \u001b[33m=>\u001b[39m p\u001b[33m.\u001b[39mimgSrc\u001b[33m.\u001b[39mincludes(\u001b[32m'404'\u001b[39m))\u001b[33m.\u001b[39mmap((p) \u001b[33m=>\u001b[39m ({ name\u001b[33m:\u001b[39m p\u001b[33m.\u001b[39mname\u001b[33m,\u001b[39m src\u001b[33m:\u001b[39m p\u001b[33m.\u001b[39mimgSrc }))\u001b[33m,\u001b[39m\n \u001b[90m 65 |\u001b[39m       \u001b[32m'problem_user product images must not use the 404 placeholder'\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 66 |\u001b[39m     )\u001b[33m.\u001b[39mtoEqual([])\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 67 |\u001b[39m     expect(products\u001b[33m.\u001b[39mevery((p) \u001b[33m=>\u001b[39m p\u001b[33m.\u001b[39mimgNaturalWidth \u001b[33m>\u001b[39m \u001b[35m0\u001b[39m))\u001b[33m.\u001b[39mtoBe(\u001b[36mtrue\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 68 |\u001b[39m     expect(\u001b[36mnew\u001b[39m \u001b[33mSet\u001b[39m(products\u001b[33m.\u001b[39mmap((p) \u001b[33m=>\u001b[39m p\u001b[33m.\u001b[39mimgSrc))\u001b[33m.\u001b[39msize)\u001b[33m.\u001b[39mtoBe(\u001b[35m6\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 69 |\u001b[39m   })\u001b[33m;\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\tests\\catalog.spec.js",
+                            "column": 7,
+                            "line": 66
+                          },
+                          "message": "Error: problem_user product images must not use the 404 placeholder\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  -  1\u001b[39m\n\u001b[31m+ Received  + 26\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"name\": \"Sauce Labs Backpack\",\u001b[39m\n\u001b[31m+     \"src\": \"/assets/sl-404-Cq1a9k9X.jpg\",\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"name\": \"Sauce Labs Bike Light\",\u001b[39m\n\u001b[31m+     \"src\": \"/assets/sl-404-Cq1a9k9X.jpg\",\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"name\": \"Sauce Labs Bolt T-Shirt\",\u001b[39m\n\u001b[31m+     \"src\": \"/assets/sl-404-Cq1a9k9X.jpg\",\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"name\": \"Sauce Labs Fleece Jacket\",\u001b[39m\n\u001b[31m+     \"src\": \"/assets/sl-404-Cq1a9k9X.jpg\",\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"name\": \"Sauce Labs Onesie\",\u001b[39m\n\u001b[31m+     \"src\": \"/assets/sl-404-Cq1a9k9X.jpg\",\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+   Object {\u001b[39m\n\u001b[31m+     \"name\": \"Test.allTheThings() T-Shirt (Red)\",\u001b[39m\n\u001b[31m+     \"src\": \"/assets/sl-404-Cq1a9k9X.jpg\",\u001b[39m\n\u001b[31m+   },\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n  64 |       products.filter((p) => p.imgSrc.includes('404')).map((p) => ({ name: p.name, src: p.imgSrc })),\n  65 |       'problem_user product images must not use the 404 placeholder'\n> 66 |     ).toEqual([]);\n     |       ^\n  67 |     expect(products.every((p) => p.imgNaturalWidth > 0)).toBe(true);\n  68 |     expect(new Set(products.map((p) => p.imgSrc)).size).toBe(6);\n  69 |   });\n    at E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\tests\\catalog.spec.js:66:7"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-31T10:57:18.259Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\test-results\\artifacts\\catalog-Catalog-sorting-an-b3452--valid-and-product-specific-chrome\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\test-results\\artifacts\\catalog-Catalog-sorting-an-b3452--valid-and-product-specific-chrome\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\test-results\\artifacts\\catalog-Catalog-sorting-an-b3452--valid-and-product-specific-chrome\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\test-results\\artifacts\\catalog-Catalog-sorting-an-b3452--valid-and-product-specific-chrome\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\tests\\catalog.spec.js",
+                        "column": 7,
+                        "line": 66
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "d4514cd69630520b3123-a703b1291a13cd63181f",
+              "file": "catalog.spec.js",
+              "line": 58,
+              "column": 3
+            },
+            {
+              "title": "TC-33 problem_user sorting reorders products",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chrome",
+                  "projectName": "chrome",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 4941,
+                      "error": {
+                        "message": "Error: problem_user sorting failed for Name (Z to A) (za)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 5\u001b[39m\n\u001b[31m+ Received  + 5\u001b[39m\n\n\u001b[2m  Array [\u001b[22m\n\u001b[32m-   \"Test.allTheThings() T-Shirt (Red)\",\u001b[39m\n\u001b[32m-   \"Sauce Labs Onesie\",\u001b[39m\n\u001b[32m-   \"Sauce Labs Fleece Jacket\",\u001b[39m\n\u001b[32m-   \"Sauce Labs Bolt T-Shirt\",\u001b[39m\n\u001b[32m-   \"Sauce Labs Bike Light\",\u001b[39m\n\u001b[2m    \"Sauce Labs Backpack\",\u001b[22m\n\u001b[31m+   \"Sauce Labs Bike Light\",\u001b[39m\n\u001b[31m+   \"Sauce Labs Bolt T-Shirt\",\u001b[39m\n\u001b[31m+   \"Sauce Labs Fleece Jacket\",\u001b[39m\n\u001b[31m+   \"Sauce Labs Onesie\",\u001b[39m\n\u001b[31m+   \"Test.allTheThings() T-Shirt (Red)\",\u001b[39m\n\u001b[2m  ]\u001b[22m",
+                        "stack": "Error: problem_user sorting failed for Name (Z to A) (za)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 5\u001b[39m\n\u001b[31m+ Received  + 5\u001b[39m\n\n\u001b[2m  Array [\u001b[22m\n\u001b[32m-   \"Test.allTheThings() T-Shirt (Red)\",\u001b[39m\n\u001b[32m-   \"Sauce Labs Onesie\",\u001b[39m\n\u001b[32m-   \"Sauce Labs Fleece Jacket\",\u001b[39m\n\u001b[32m-   \"Sauce Labs Bolt T-Shirt\",\u001b[39m\n\u001b[32m-   \"Sauce Labs Bike Light\",\u001b[39m\n\u001b[2m    \"Sauce Labs Backpack\",\u001b[22m\n\u001b[31m+   \"Sauce Labs Bike Light\",\u001b[39m\n\u001b[31m+   \"Sauce Labs Bolt T-Shirt\",\u001b[39m\n\u001b[31m+   \"Sauce Labs Fleece Jacket\",\u001b[39m\n\u001b[31m+   \"Sauce Labs Onesie\",\u001b[39m\n\u001b[31m+   \"Test.allTheThings() T-Shirt (Red)\",\u001b[39m\n\u001b[2m  ]\u001b[22m\n    at E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\tests\\catalog.spec.js:77:100",
+                        "location": {
+                          "file": "E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\tests\\catalog.spec.js",
+                          "column": 100,
+                          "line": 77
+                        },
+                        "snippet": " \u001b[90m 75 |\u001b[39m       \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[33mSORT_SELECTOR\u001b[39m)\u001b[33m.\u001b[39mselectOption(sortCase\u001b[33m.\u001b[39mvalue)\u001b[33m;\u001b[39m\n \u001b[90m 76 |\u001b[39m       \u001b[36mconst\u001b[39m actualNames \u001b[33m=\u001b[39m (\u001b[36mawait\u001b[39m readInventory(page))\u001b[33m.\u001b[39mmap((p) \u001b[33m=>\u001b[39m p\u001b[33m.\u001b[39mname)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 77 |\u001b[39m       expect(actualNames\u001b[33m,\u001b[39m \u001b[32m`problem_user sorting failed for ${sortCase.label} (${sortCase.value})`\u001b[39m)\u001b[33m.\u001b[39mtoEqual(\n \u001b[90m    |\u001b[39m                                                                                                    \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 78 |\u001b[39m         sortCase\u001b[33m.\u001b[39mexpectedNames\n \u001b[90m 79 |\u001b[39m       )\u001b[33m;\u001b[39m\n \u001b[90m 80 |\u001b[39m     }"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\tests\\catalog.spec.js",
+                            "column": 100,
+                            "line": 77
+                          },
+                          "message": "Error: problem_user sorting failed for Name (Z to A) (za)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 5\u001b[39m\n\u001b[31m+ Received  + 5\u001b[39m\n\n\u001b[2m  Array [\u001b[22m\n\u001b[32m-   \"Test.allTheThings() T-Shirt (Red)\",\u001b[39m\n\u001b[32m-   \"Sauce Labs Onesie\",\u001b[39m\n\u001b[32m-   \"Sauce Labs Fleece Jacket\",\u001b[39m\n\u001b[32m-   \"Sauce Labs Bolt T-Shirt\",\u001b[39m\n\u001b[32m-   \"Sauce Labs Bike Light\",\u001b[39m\n\u001b[2m    \"Sauce Labs Backpack\",\u001b[22m\n\u001b[31m+   \"Sauce Labs Bike Light\",\u001b[39m\n\u001b[31m+   \"Sauce Labs Bolt T-Shirt\",\u001b[39m\n\u001b[31m+   \"Sauce Labs Fleece Jacket\",\u001b[39m\n\u001b[31m+   \"Sauce Labs Onesie\",\u001b[39m\n\u001b[31m+   \"Test.allTheThings() T-Shirt (Red)\",\u001b[39m\n\u001b[2m  ]\u001b[22m\n\n  75 |       await page.locator(SORT_SELECTOR).selectOption(sortCase.value);\n  76 |       const actualNames = (await readInventory(page)).map((p) => p.name);\n> 77 |       expect(actualNames, `problem_user sorting failed for ${sortCase.label} (${sortCase.value})`).toEqual(\n     |                                                                                                    ^\n  78 |         sortCase.expectedNames\n  79 |       );\n  80 |     }\n    at E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\tests\\catalog.spec.js:77:100"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-31T10:57:22.880Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\test-results\\artifacts\\catalog-Catalog-sorting-an-5a1bd-r-sorting-reorders-products-chrome\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\test-results\\artifacts\\catalog-Catalog-sorting-an-5a1bd-r-sorting-reorders-products-chrome\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\test-results\\artifacts\\catalog-Catalog-sorting-an-5a1bd-r-sorting-reorders-products-chrome\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\test-results\\artifacts\\catalog-Catalog-sorting-an-5a1bd-r-sorting-reorders-products-chrome\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\tests\\catalog.spec.js",
+                        "column": 100,
+                        "line": 77
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "d4514cd69630520b3123-73a92cdafa5333ebab33",
+              "file": "catalog.spec.js",
+              "line": 71,
+              "column": 3
+            },
+            {
+              "title": "TC-36 visual_user prices match baseline catalog",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chrome",
+                  "projectName": "chrome",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 3788,
+                      "error": {
+                        "message": "Error: visual_user displayed prices should match standard_user baseline\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 6\u001b[39m\n\u001b[31m+ Received  + 6\u001b[39m\n\n\u001b[2m  Object {\u001b[22m\n\u001b[32m-   \"Sauce Labs Backpack\": \"$29.99\",\u001b[39m\n\u001b[32m-   \"Sauce Labs Bike Light\": \"$9.99\",\u001b[39m\n\u001b[32m-   \"Sauce Labs Bolt T-Shirt\": \"$15.99\",\u001b[39m\n\u001b[32m-   \"Sauce Labs Fleece Jacket\": \"$49.99\",\u001b[39m\n\u001b[32m-   \"Sauce Labs Onesie\": \"$7.99\",\u001b[39m\n\u001b[32m-   \"Test.allTheThings() T-Shirt (Red)\": \"$15.99\",\u001b[39m\n\u001b[31m+   \"Sauce Labs Backpack\": \"$40.9\",\u001b[39m\n\u001b[31m+   \"Sauce Labs Bike Light\": \"$51.61\",\u001b[39m\n\u001b[31m+   \"Sauce Labs Bolt T-Shirt\": \"$32.02\",\u001b[39m\n\u001b[31m+   \"Sauce Labs Fleece Jacket\": \"$60.98\",\u001b[39m\n\u001b[31m+   \"Sauce Labs Onesie\": \"$33.41\",\u001b[39m\n\u001b[31m+   \"Test.allTheThings() T-Shirt (Red)\": \"$71.96\",\u001b[39m\n\u001b[2m  }\u001b[22m",
+                        "stack": "Error: visual_user displayed prices should match standard_user baseline\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 6\u001b[39m\n\u001b[31m+ Received  + 6\u001b[39m\n\n\u001b[2m  Object {\u001b[22m\n\u001b[32m-   \"Sauce Labs Backpack\": \"$29.99\",\u001b[39m\n\u001b[32m-   \"Sauce Labs Bike Light\": \"$9.99\",\u001b[39m\n\u001b[32m-   \"Sauce Labs Bolt T-Shirt\": \"$15.99\",\u001b[39m\n\u001b[32m-   \"Sauce Labs Fleece Jacket\": \"$49.99\",\u001b[39m\n\u001b[32m-   \"Sauce Labs Onesie\": \"$7.99\",\u001b[39m\n\u001b[32m-   \"Test.allTheThings() T-Shirt (Red)\": \"$15.99\",\u001b[39m\n\u001b[31m+   \"Sauce Labs Backpack\": \"$40.9\",\u001b[39m\n\u001b[31m+   \"Sauce Labs Bike Light\": \"$51.61\",\u001b[39m\n\u001b[31m+   \"Sauce Labs Bolt T-Shirt\": \"$32.02\",\u001b[39m\n\u001b[31m+   \"Sauce Labs Fleece Jacket\": \"$60.98\",\u001b[39m\n\u001b[31m+   \"Sauce Labs Onesie\": \"$33.41\",\u001b[39m\n\u001b[31m+   \"Test.allTheThings() T-Shirt (Red)\": \"$71.96\",\u001b[39m\n\u001b[2m  }\u001b[22m\n    at E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\tests\\catalog.spec.js:92:97",
+                        "location": {
+                          "file": "E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\tests\\catalog.spec.js",
+                          "column": 97,
+                          "line": 92
+                        },
+                        "snippet": " \u001b[90m 90 |\u001b[39m     \u001b[36mconst\u001b[39m actualByProduct \u001b[33m=\u001b[39m \u001b[33mObject\u001b[39m\u001b[33m.\u001b[39mfromEntries(products\u001b[33m.\u001b[39mmap((p) \u001b[33m=>\u001b[39m [p\u001b[33m.\u001b[39mname\u001b[33m,\u001b[39m p\u001b[33m.\u001b[39mprice]))\u001b[33m;\u001b[39m\n \u001b[90m 91 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 92 |\u001b[39m     expect(actualByProduct\u001b[33m,\u001b[39m \u001b[32m'visual_user displayed prices should match standard_user baseline'\u001b[39m)\u001b[33m.\u001b[39mtoEqual(\n \u001b[90m    |\u001b[39m                                                                                                 \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 93 |\u001b[39m       expectedByBaseline\n \u001b[90m 94 |\u001b[39m     )\u001b[33m;\u001b[39m\n \u001b[90m 95 |\u001b[39m   })\u001b[33m;\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\tests\\catalog.spec.js",
+                            "column": 97,
+                            "line": 92
+                          },
+                          "message": "Error: visual_user displayed prices should match standard_user baseline\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 6\u001b[39m\n\u001b[31m+ Received  + 6\u001b[39m\n\n\u001b[2m  Object {\u001b[22m\n\u001b[32m-   \"Sauce Labs Backpack\": \"$29.99\",\u001b[39m\n\u001b[32m-   \"Sauce Labs Bike Light\": \"$9.99\",\u001b[39m\n\u001b[32m-   \"Sauce Labs Bolt T-Shirt\": \"$15.99\",\u001b[39m\n\u001b[32m-   \"Sauce Labs Fleece Jacket\": \"$49.99\",\u001b[39m\n\u001b[32m-   \"Sauce Labs Onesie\": \"$7.99\",\u001b[39m\n\u001b[32m-   \"Test.allTheThings() T-Shirt (Red)\": \"$15.99\",\u001b[39m\n\u001b[31m+   \"Sauce Labs Backpack\": \"$40.9\",\u001b[39m\n\u001b[31m+   \"Sauce Labs Bike Light\": \"$51.61\",\u001b[39m\n\u001b[31m+   \"Sauce Labs Bolt T-Shirt\": \"$32.02\",\u001b[39m\n\u001b[31m+   \"Sauce Labs Fleece Jacket\": \"$60.98\",\u001b[39m\n\u001b[31m+   \"Sauce Labs Onesie\": \"$33.41\",\u001b[39m\n\u001b[31m+   \"Test.allTheThings() T-Shirt (Red)\": \"$71.96\",\u001b[39m\n\u001b[2m  }\u001b[22m\n\n  90 |     const actualByProduct = Object.fromEntries(products.map((p) => [p.name, p.price]));\n  91 |\n> 92 |     expect(actualByProduct, 'visual_user displayed prices should match standard_user baseline').toEqual(\n     |                                                                                                 ^\n  93 |       expectedByBaseline\n  94 |     );\n  95 |   });\n    at E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\tests\\catalog.spec.js:92:97"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-31T10:57:32.056Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\test-results\\artifacts\\catalog-Catalog-sorting-an-9e367-ices-match-baseline-catalog-chrome\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\test-results\\artifacts\\catalog-Catalog-sorting-an-9e367-ices-match-baseline-catalog-chrome\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\test-results\\artifacts\\catalog-Catalog-sorting-an-9e367-ices-match-baseline-catalog-chrome\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\test-results\\artifacts\\catalog-Catalog-sorting-an-9e367-ices-match-baseline-catalog-chrome\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\tests\\catalog.spec.js",
+                        "column": 97,
+                        "line": 92
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "d4514cd69630520b3123-71eaae1fc18ee71baacb",
+              "file": "catalog.spec.js",
+              "line": 83,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "checkout.spec.js",
+      "file": "checkout.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Checkout, order totals, and confirmation",
+          "file": "checkout.spec.js",
+          "line": 47,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-23 required-field validation: all fields empty",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chrome",
+                  "projectName": "chrome",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4623,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-31T10:57:39.003Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "24e4b3ac21f7f473b7e5-3cffe64260047c7260ea",
+              "file": "checkout.spec.js",
+              "line": 49,
+              "column": 5
+            },
+            {
+              "title": "TC-24 required-field validation: last name missing",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chrome",
+                  "projectName": "chrome",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4742,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-31T10:57:44.152Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "24e4b3ac21f7f473b7e5-cc920a1f97966aec42e9",
+              "file": "checkout.spec.js",
+              "line": 49,
+              "column": 5
+            },
+            {
+              "title": "TC-25 required-field validation: postal code missing",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chrome",
+                  "projectName": "chrome",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2388,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-31T10:57:48.903Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "24e4b3ac21f7f473b7e5-cb147c847f5d71c32a11",
+              "file": "checkout.spec.js",
+              "line": 49,
+              "column": 5
+            },
+            {
+              "title": "TC-26 whitespace-only customer information is rejected",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chrome",
+                  "projectName": "chrome",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 7529,
+                      "error": {
+                        "message": "Error: Whitespace-only customer fields must be rejected and stay on step 1 (DEF-02)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected pattern: \u001b[32m/\\/checkout-step-one\\.html$/\u001b[39m\nReceived string:  \u001b[31m\"https://www.saucedemo.com/checkout-step-two.html\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Whitespace-only customer fields must be rejected and stay on step 1 (DEF-02) with timeout 5000ms\u001b[22m\n\u001b[2m    14 × locator resolved to <html lang=\"en\">…</html>\u001b[22m\n\u001b[2m       - unexpected value \"https://www.saucedemo.com/checkout-step-two.html\"\u001b[22m\n",
+                        "stack": "Error: Whitespace-only customer fields must be rejected and stay on step 1 (DEF-02)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected pattern: \u001b[32m/\\/checkout-step-one\\.html$/\u001b[39m\nReceived string:  \u001b[31m\"https://www.saucedemo.com/checkout-step-two.html\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Whitespace-only customer fields must be rejected and stay on step 1 (DEF-02) with timeout 5000ms\u001b[22m\n\u001b[2m    14 × locator resolved to <html lang=\"en\">…</html>\u001b[22m\n\u001b[2m       - unexpected value \"https://www.saucedemo.com/checkout-step-two.html\"\u001b[22m\n\n    at E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\tests\\checkout.spec.js:78:7",
+                        "location": {
+                          "file": "E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\tests\\checkout.spec.js",
+                          "column": 7,
+                          "line": 78
+                        },
+                        "snippet": " \u001b[90m 76 |\u001b[39m       page\u001b[33m,\u001b[39m\n \u001b[90m 77 |\u001b[39m       \u001b[32m'Whitespace-only customer fields must be rejected and stay on step 1 (DEF-02)'\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 78 |\u001b[39m     )\u001b[33m.\u001b[39mtoHaveURL(\u001b[35m/\\/checkout-step-one\\.html$/\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 79 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'[data-test=\"error\"]'\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m 80 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 81 |\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\tests\\checkout.spec.js",
+                            "column": 7,
+                            "line": 78
+                          },
+                          "message": "Error: Whitespace-only customer fields must be rejected and stay on step 1 (DEF-02)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected pattern: \u001b[32m/\\/checkout-step-one\\.html$/\u001b[39m\nReceived string:  \u001b[31m\"https://www.saucedemo.com/checkout-step-two.html\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Whitespace-only customer fields must be rejected and stay on step 1 (DEF-02) with timeout 5000ms\u001b[22m\n\u001b[2m    14 × locator resolved to <html lang=\"en\">…</html>\u001b[22m\n\u001b[2m       - unexpected value \"https://www.saucedemo.com/checkout-step-two.html\"\u001b[22m\n\n\n  76 |       page,\n  77 |       'Whitespace-only customer fields must be rejected and stay on step 1 (DEF-02)'\n> 78 |     ).toHaveURL(/\\/checkout-step-one\\.html$/);\n     |       ^\n  79 |     await expect(page.locator('[data-test=\"error\"]')).toBeVisible();\n  80 |   });\n  81 |\n    at E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\tests\\checkout.spec.js:78:7"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-31T10:57:51.296Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\test-results\\artifacts\\checkout-Checkout-order-to-6a45d-mer-information-is-rejected-chrome\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\test-results\\artifacts\\checkout-Checkout-order-to-6a45d-mer-information-is-rejected-chrome\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\test-results\\artifacts\\checkout-Checkout-order-to-6a45d-mer-information-is-rejected-chrome\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\test-results\\artifacts\\checkout-Checkout-order-to-6a45d-mer-information-is-rejected-chrome\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\tests\\checkout.spec.js",
+                        "column": 7,
+                        "line": 78
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "24e4b3ac21f7f473b7e5-a77421e3a654c76859b4",
+              "file": "checkout.spec.js",
+              "line": 67,
+              "column": 3
+            },
+            {
+              "title": "TC-27 valid customer information advances to overview",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chrome",
+                  "projectName": "chrome",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4697,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-31T10:58:00.005Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "24e4b3ac21f7f473b7e5-517017fadec2cbe0142c",
+              "file": "checkout.spec.js",
+              "line": 82,
+              "column": 3
+            },
+            {
+              "title": "TC-28 overview items and 2-item totals",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chrome",
+                  "projectName": "chrome",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 4531,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-31T10:58:05.167Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "24e4b3ac21f7f473b7e5-ce962a06d0cb3fce6c22",
+              "file": "checkout.spec.js",
+              "line": 95,
+              "column": 5
+            },
+            {
+              "title": "TC-29 overview items and 3-item totals",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chrome",
+                  "projectName": "chrome",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2779,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-31T10:58:09.705Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "24e4b3ac21f7f473b7e5-542e1f8140425ff636f1",
+              "file": "checkout.spec.js",
+              "line": 95,
+              "column": 5
+            },
+            {
+              "title": "TC-30 Finish shows confirmation and clears the cart",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chrome",
+                  "projectName": "chrome",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2685,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-31T10:58:12.489Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "24e4b3ac21f7f473b7e5-8aa49d2f3eb5d114bf3e",
+              "file": "checkout.spec.js",
+              "line": 116,
+              "column": 3
+            },
+            {
+              "title": "TC-31 empty cart cannot proceed to checkout",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chrome",
+                  "projectName": "chrome",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 7236,
+                      "error": {
+                        "message": "Error: Checkout must be blocked for an empty cart; a $0 order is possible when it is enabled (DEF-03)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeDisabled\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('[data-test=\"checkout\"]')\nExpected: disabled\nReceived: enabled\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Checkout must be blocked for an empty cart; a $0 order is possible when it is enabled (DEF-03) locator('[data-test=\"checkout\"]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-test=\"checkout\"]')\u001b[22m\n\u001b[2m    14 × locator resolved to <button id=\"checkout\" name=\"checkout\" data-test=\"checkout\" class=\"btn btn_action btn_medium checkout_button \">Checkout</button>\u001b[22m\n\u001b[2m       - unexpected value \"enabled\"\u001b[22m\n",
+                        "stack": "Error: Checkout must be blocked for an empty cart; a $0 order is possible when it is enabled (DEF-03)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeDisabled\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('[data-test=\"checkout\"]')\nExpected: disabled\nReceived: enabled\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Checkout must be blocked for an empty cart; a $0 order is possible when it is enabled (DEF-03) locator('[data-test=\"checkout\"]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-test=\"checkout\"]')\u001b[22m\n\u001b[2m    14 × locator resolved to <button id=\"checkout\" name=\"checkout\" data-test=\"checkout\" class=\"btn btn_action btn_medium checkout_button \">Checkout</button>\u001b[22m\n\u001b[2m       - unexpected value \"enabled\"\u001b[22m\n\n    at E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\tests\\checkout.spec.js:147:7",
+                        "location": {
+                          "file": "E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\tests\\checkout.spec.js",
+                          "column": 7,
+                          "line": 147
+                        },
+                        "snippet": " \u001b[90m 145 |\u001b[39m       page\u001b[33m.\u001b[39mlocator(\u001b[32m'[data-test=\"checkout\"]'\u001b[39m)\u001b[33m,\u001b[39m\n \u001b[90m 146 |\u001b[39m       \u001b[32m'Checkout must be blocked for an empty cart; a $0 order is possible when it is enabled (DEF-03)'\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 147 |\u001b[39m     )\u001b[33m.\u001b[39mtoBeDisabled()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 148 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 149 |\u001b[39m\n \u001b[90m 150 |\u001b[39m   test(\u001b[32m'TC-35 error_user checkout information, Last Name retention, and Finish'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\tests\\checkout.spec.js",
+                            "column": 7,
+                            "line": 147
+                          },
+                          "message": "Error: Checkout must be blocked for an empty cart; a $0 order is possible when it is enabled (DEF-03)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeDisabled\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('[data-test=\"checkout\"]')\nExpected: disabled\nReceived: enabled\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Checkout must be blocked for an empty cart; a $0 order is possible when it is enabled (DEF-03) locator('[data-test=\"checkout\"]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-test=\"checkout\"]')\u001b[22m\n\u001b[2m    14 × locator resolved to <button id=\"checkout\" name=\"checkout\" data-test=\"checkout\" class=\"btn btn_action btn_medium checkout_button \">Checkout</button>\u001b[22m\n\u001b[2m       - unexpected value \"enabled\"\u001b[22m\n\n\n  145 |       page.locator('[data-test=\"checkout\"]'),\n  146 |       'Checkout must be blocked for an empty cart; a $0 order is possible when it is enabled (DEF-03)'\n> 147 |     ).toBeDisabled();\n      |       ^\n  148 |   });\n  149 |\n  150 |   test('TC-35 error_user checkout information, Last Name retention, and Finish', async ({ page }) => {\n    at E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\tests\\checkout.spec.js:147:7"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-31T10:58:15.182Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\test-results\\artifacts\\checkout-Checkout-order-to-8d8bf--cannot-proceed-to-checkout-chrome\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\test-results\\artifacts\\checkout-Checkout-order-to-8d8bf--cannot-proceed-to-checkout-chrome\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\test-results\\artifacts\\checkout-Checkout-order-to-8d8bf--cannot-proceed-to-checkout-chrome\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\test-results\\artifacts\\checkout-Checkout-order-to-8d8bf--cannot-proceed-to-checkout-chrome\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\tests\\checkout.spec.js",
+                        "column": 7,
+                        "line": 147
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "24e4b3ac21f7f473b7e5-64026bb1c145c64d9acc",
+              "file": "checkout.spec.js",
+              "line": 139,
+              "column": 3
+            },
+            {
+              "title": "TC-35 error_user checkout information, Last Name retention, and Finish",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chrome",
+                  "projectName": "chrome",
+                  "results": [
+                    {
+                      "workerIndex": 7,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 15565,
+                      "error": {
+                        "message": "Error: error_user Last Name field must retain typed input \"Tester\" (DEF-07)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveValue\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('[data-test=\"lastName\"]')\nExpected: \u001b[32m\"Tester\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - error_user Last Name field must retain typed input \"Tester\" (DEF-07) locator('[data-test=\"lastName\"]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-test=\"lastName\"]')\u001b[22m\n\u001b[2m    14 × locator resolved to <input value=\"\" type=\"text\" id=\"last-name\" name=\"lastName\" autocorrect=\"off\" data-test=\"lastName\" autocapitalize=\"none\" aria-label=\"Last Name\" placeholder=\"Last Name\" class=\"input_error form_input\"/>\u001b[22m\n\u001b[2m       - unexpected value \"\"\u001b[22m\n",
+                        "stack": "Error: error_user Last Name field must retain typed input \"Tester\" (DEF-07)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveValue\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('[data-test=\"lastName\"]')\nExpected: \u001b[32m\"Tester\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - error_user Last Name field must retain typed input \"Tester\" (DEF-07) locator('[data-test=\"lastName\"]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-test=\"lastName\"]')\u001b[22m\n\u001b[2m    14 × locator resolved to <input value=\"\" type=\"text\" id=\"last-name\" name=\"lastName\" autocorrect=\"off\" data-test=\"lastName\" autocapitalize=\"none\" aria-label=\"Last Name\" placeholder=\"Last Name\" class=\"input_error form_input\"/>\u001b[22m\n\u001b[2m       - unexpected value \"\"\u001b[22m\n\n    at E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\tests\\checkout.spec.js:164:8",
+                        "location": {
+                          "file": "E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\tests\\checkout.spec.js",
+                          "column": 8,
+                          "line": 164
+                        },
+                        "snippet": " \u001b[90m 162 |\u001b[39m         \u001b[32m'error_user Last Name field must retain typed input \"Tester\" (DEF-07)'\u001b[39m\n \u001b[90m 163 |\u001b[39m       )\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 164 |\u001b[39m       \u001b[33m.\u001b[39mtoHaveValue(\u001b[32m'Tester'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 165 |\u001b[39m\n \u001b[90m 166 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'[data-test=\"continue\"]'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 167 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL(\u001b[35m/\\/checkout-step-two\\.html$/\u001b[39m)\u001b[33m;\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\tests\\checkout.spec.js",
+                            "column": 8,
+                            "line": 164
+                          },
+                          "message": "Error: error_user Last Name field must retain typed input \"Tester\" (DEF-07)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveValue\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('[data-test=\"lastName\"]')\nExpected: \u001b[32m\"Tester\"\u001b[39m\nReceived: \u001b[31m\"\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - error_user Last Name field must retain typed input \"Tester\" (DEF-07) locator('[data-test=\"lastName\"]') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-test=\"lastName\"]')\u001b[22m\n\u001b[2m    14 × locator resolved to <input value=\"\" type=\"text\" id=\"last-name\" name=\"lastName\" autocorrect=\"off\" data-test=\"lastName\" autocapitalize=\"none\" aria-label=\"Last Name\" placeholder=\"Last Name\" class=\"input_error form_input\"/>\u001b[22m\n\u001b[2m       - unexpected value \"\"\u001b[22m\n\n\n  162 |         'error_user Last Name field must retain typed input \"Tester\" (DEF-07)'\n  163 |       )\n> 164 |       .toHaveValue('Tester');\n      |        ^\n  165 |\n  166 |     await page.locator('[data-test=\"continue\"]').click();\n  167 |     await expect(page).toHaveURL(/\\/checkout-step-two\\.html$/);\n    at E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\tests\\checkout.spec.js:164:8"
+                        },
+                        {
+                          "location": {
+                            "file": "E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\tests\\checkout.spec.js",
+                            "column": 7,
+                            "line": 173
+                          },
+                          "message": "Error: error_user Finish must navigate to the order confirmation page (DEF-08)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected pattern: \u001b[32m/\\/checkout-complete\\.html$/\u001b[39m\nReceived string:  \u001b[31m\"https://www.saucedemo.com/checkout-step-two.html\"\u001b[39m\nTimeout: 4000ms\n\nCall log:\n\u001b[2m  - error_user Finish must navigate to the order confirmation page (DEF-08) with timeout 4000ms\u001b[22m\n\u001b[2m    12 × locator resolved to <html lang=\"en\">…</html>\u001b[22m\n\u001b[2m       - unexpected value \"https://www.saucedemo.com/checkout-step-two.html\"\u001b[22m\n\n\n  171 |       page,\n  172 |       'error_user Finish must navigate to the order confirmation page (DEF-08)'\n> 173 |     ).toHaveURL(/\\/checkout-complete\\.html$/, { timeout: 4000 });\n      |       ^\n  174 |   });\n  175 | });\n  176 |\n    at E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\tests\\checkout.spec.js:173:7"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-31T10:58:23.760Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\test-results\\artifacts\\checkout-Checkout-order-to-5104c-t-Name-retention-and-Finish-chrome\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\test-results\\artifacts\\checkout-Checkout-order-to-5104c-t-Name-retention-and-Finish-chrome\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\test-results\\artifacts\\checkout-Checkout-order-to-5104c-t-Name-retention-and-Finish-chrome\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\test-results\\artifacts\\checkout-Checkout-order-to-5104c-t-Name-retention-and-Finish-chrome\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "E:\\opencode\\facebook-signup-qa\\saucedemo-qa\\tests\\checkout.spec.js",
+                        "column": 8,
+                        "line": 164
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "24e4b3ac21f7f473b7e5-8dd9c64d15da63ab8a77",
+              "file": "checkout.spec.js",
+              "line": 150,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-31T10:55:44.372Z",
+    "duration": 175942.545,
+    "expected": 26,
+    "skipped": 0,
+    "unexpected": 8,
+    "flaky": 0
+  }
+}
