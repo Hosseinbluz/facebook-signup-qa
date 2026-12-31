@@ -1,0 +1,149 @@
+- generic [ref=e13]:
+  - generic [ref=e24]:
+    - button "Back" [ref=e27] [cursor=pointer]
+    - main [ref=e34]:
+      - generic [ref=e37]:
+        - img "Meta logo" [ref=e39]
+        - generic [ref=e47]:
+          - heading "Get started on Facebook with a Meta Account" [level=1] [ref=e49]
+          - generic [ref=e51]: A Meta Account lets you access multiple Meta technologies, like Facebook, easily and securely.
+        - generic [ref=e54]: All fields are required unless marked optional.
+        - generic [ref=e59]:
+          - generic [ref=e60]: Name
+          - generic [ref=e68]:
+            - generic [ref=e72]:
+              - textbox "First name" [required] [ref=e73]
+              - generic: First name
+            - generic [ref=e77]:
+              - textbox "Last name" [required] [ref=e78]
+              - generic: Last name
+        - generic [ref=e82]:
+          - generic [ref=e86]:
+            - generic [ref=e87]: Birthday
+            - button "Click for more information about entering birthday" [ref=e90] [cursor=pointer]
+          - group "Birthday" [ref=e99]:
+            - combobox "Select Month" [required] [ref=e103] [cursor=pointer]:
+              - generic [ref=e104]: Month
+            - combobox "Select Day" [required] [ref=e111] [cursor=pointer]:
+              - generic [ref=e112]: Day
+            - combobox "Select Year" [required] [ref=e119] [cursor=pointer]:
+              - generic [ref=e120]: Year
+        - generic [ref=e130]:
+          - generic [ref=e134]:
+            - generic [ref=e135]: Gender
+            - button "Click for more information about selecting gender" [ref=e138] [cursor=pointer]
+          - combobox "Gender" [required] [ref=e146] [cursor=pointer]:
+            - generic [ref=e147]: Select your gender
+        - generic [ref=e153]:
+          - generic [ref=e157]:
+            - generic [ref=e158]: Mobile number or email
+            - generic [ref=e168]:
+              - textbox "Mobile number or email" [required] [ref=e169]
+              - generic: Mobile number or email
+          - generic [ref=e171]:
+            - text: You may receive notifications from us.
+            - link "Learn why we ask for your contact information" [ref=e172] [cursor=pointer]:
+              - /url: /help/297947214257999/?helpref=uf_share
+        - generic [ref=e176]:
+          - generic [ref=e177]: Password
+          - generic [ref=e187]:
+            - textbox "Password" [required] [ref=e188]
+            - generic: Password
+        - generic [ref=e194]:
+          - generic [ref=e197]:
+            - text: People who use our service may have uploaded your contact information to Facebook.
+            - link "Learn more" [ref=e198] [cursor=pointer]:
+              - /url: /help/637205020878504
+            - text: .
+          - generic [ref=e201]:
+            - text: By tapping Submit, you agree to create an account and to Facebook's
+            - link "Terms" [ref=e202] [cursor=pointer]:
+              - /url: /terms.php
+            - text: . Learn how we collect, use and share your data in our
+            - link "Privacy Policy" [ref=e203] [cursor=pointer]:
+              - /url: /policy.php
+            - text: and how we use cookies and similar technology in our
+            - link "Cookies Policy" [ref=e204] [cursor=pointer]:
+              - /url: /help/cookies
+            - text: .
+          - generic [ref=e207]:
+            - text: The
+            - link "Privacy Policy" [ref=e208] [cursor=pointer]:
+              - /url: /policy.php
+            - text: describes the ways we can use the information we collect when you create an account. For example, we use this information to provide, personalize and improve our products, including ads.
+        - generic [ref=e211]:
+          - button "Submit" [ref=e214] [cursor=pointer]
+          - button "I already have an account" [ref=e220] [cursor=pointer]
+  - contentinfo [ref=e226]:
+    - generic [ref=e235]:
+      - generic [ref=e237]:
+        - generic [ref=e238]: English (US)
+        - link "Deutsch" [ref=e242] [cursor=pointer]:
+          - /url: "#"
+        - link "Türkçe" [ref=e245] [cursor=pointer]:
+          - /url: "#"
+        - link "Polski" [ref=e248] [cursor=pointer]:
+          - /url: "#"
+        - link "Italiano" [ref=e251] [cursor=pointer]:
+          - /url: "#"
+        - link "Română" [ref=e254] [cursor=pointer]:
+          - /url: "#"
+        - link "Français (France)" [ref=e257] [cursor=pointer]:
+          - /url: "#"
+        - link "More languages…" [ref=e260] [cursor=pointer]:
+          - /url: "#"
+      - generic [ref=e263]:
+        - link "Sign Up" [ref=e266] [cursor=pointer]:
+          - /url: "/reg/"
+        - link "Log In" [ref=e269] [cursor=pointer]:
+          - /url: "/login/"
+        - link "Messenger" [ref=e272] [cursor=pointer]:
+          - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fmessenger.com%2F&h=AUCpQHGTfV-3yF0dKh1CiU1v0IIdyNSWKKiSgDNdRPHhQU3kGgfNyiQvfHHX1PnSrE3HhJxo9TzlROnL_HBwc7Fd8meNgchjVB5r_469qi2Txu-La8v3e3HKQ-ya_CDrtlG-VN9ptijmR4jtDPYcXQ
+        - link "Facebook Lite" [ref=e275] [cursor=pointer]:
+          - /url: "/lite/"
+        - link "Video" [ref=e278] [cursor=pointer]:
+          - /url: "/watch/"
+        - link "Meta Pay" [ref=e281] [cursor=pointer]:
+          - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fabout.meta.com%2Ftechnologies%2Fmeta-pay&h=AUCpQHGTfV-3yF0dKh1CiU1v0IIdyNSWKKiSgDNdRPHhQU3kGgfNyiQvfHHX1PnSrE3HhJxo9TzlROnL_HBwc7Fd8meNgchjVB5r_469qi2Txu-La8v3e3HKQ-ya_CDrtlG-VN9ptijmR4jtDPYcXQ
+        - link "Meta Store" [ref=e284] [cursor=pointer]:
+          - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.meta.com%2F&h=AUCpQHGTfV-3yF0dKh1CiU1v0IIdyNSWKKiSgDNdRPHhQU3kGgfNyiQvfHHX1PnSrE3HhJxo9TzlROnL_HBwc7Fd8meNgchjVB5r_469qi2Txu-La8v3e3HKQ-ya_CDrtlG-VN9ptijmR4jtDPYcXQ
+        - link "Meta Quest" [ref=e287] [cursor=pointer]:
+          - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.meta.com%2Fquest%2F&h=AUCpQHGTfV-3yF0dKh1CiU1v0IIdyNSWKKiSgDNdRPHhQU3kGgfNyiQvfHHX1PnSrE3HhJxo9TzlROnL_HBwc7Fd8meNgchjVB5r_469qi2Txu-La8v3e3HKQ-ya_CDrtlG-VN9ptijmR4jtDPYcXQ
+        - link "Ray-Ban Meta" [ref=e290] [cursor=pointer]:
+          - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.meta.com%2Fai-glasses%2Fray-ban-meta%2F&h=AUCpQHGTfV-3yF0dKh1CiU1v0IIdyNSWKKiSgDNdRPHhQU3kGgfNyiQvfHHX1PnSrE3HhJxo9TzlROnL_HBwc7Fd8meNgchjVB5r_469qi2Txu-La8v3e3HKQ-ya_CDrtlG-VN9ptijmR4jtDPYcXQ
+        - link "Meta AI" [ref=e293] [cursor=pointer]:
+          - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.meta.ai%2F&h=AUCpQHGTfV-3yF0dKh1CiU1v0IIdyNSWKKiSgDNdRPHhQU3kGgfNyiQvfHHX1PnSrE3HhJxo9TzlROnL_HBwc7Fd8meNgchjVB5r_469qi2Txu-La8v3e3HKQ-ya_CDrtlG-VN9ptijmR4jtDPYcXQ
+        - link "Muse" [ref=e296] [cursor=pointer]:
+          - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fmuse.ai%2F&h=AUCpQHGTfV-3yF0dKh1CiU1v0IIdyNSWKKiSgDNdRPHhQU3kGgfNyiQvfHHX1PnSrE3HhJxo9TzlROnL_HBwc7Fd8meNgchjVB5r_469qi2Txu-La8v3e3HKQ-ya_CDrtlG-VN9ptijmR4jtDPYcXQ
+        - link "Instagram" [ref=e299] [cursor=pointer]:
+          - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.instagram.com%2F&h=AUCpQHGTfV-3yF0dKh1CiU1v0IIdyNSWKKiSgDNdRPHhQU3kGgfNyiQvfHHX1PnSrE3HhJxo9TzlROnL_HBwc7Fd8meNgchjVB5r_469qi2Txu-La8v3e3HKQ-ya_CDrtlG-VN9ptijmR4jtDPYcXQ
+        - link "Threads" [ref=e302] [cursor=pointer]:
+          - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.threads.com%2F&h=AUCpQHGTfV-3yF0dKh1CiU1v0IIdyNSWKKiSgDNdRPHhQU3kGgfNyiQvfHHX1PnSrE3HhJxo9TzlROnL_HBwc7Fd8meNgchjVB5r_469qi2Txu-La8v3e3HKQ-ya_CDrtlG-VN9ptijmR4jtDPYcXQ
+        - link "Privacy Policy" [ref=e305] [cursor=pointer]:
+          - /url: /privacy/policy/?entry_point=facebook_page_footer
+        - link "Ranking Transparency" [ref=e308] [cursor=pointer]:
+          - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Ftransparency.meta.com%2Ffeatures%2Fexplaining-ranking%2F&h=AUCpQHGTfV-3yF0dKh1CiU1v0IIdyNSWKKiSgDNdRPHhQU3kGgfNyiQvfHHX1PnSrE3HhJxo9TzlROnL_HBwc7Fd8meNgchjVB5r_469qi2Txu-La8v3e3HKQ-ya_CDrtlG-VN9ptijmR4jtDPYcXQ
+        - link "Privacy Center" [ref=e311] [cursor=pointer]:
+          - /url: /privacy/center/?entry_point=facebook_page_footer
+        - link "About" [ref=e314] [cursor=pointer]:
+          - /url: "/about/"
+        - link "Create ad" [ref=e317] [cursor=pointer]:
+          - /url: /ad_campaign/landing.php?placement=pflo&campaign_id=402047449186&nav_source=unknown&extra_1=auto
+        - link "Create Page" [ref=e320] [cursor=pointer]:
+          - /url: /pages/create/?ref_type=site_footer
+        - link "Developers" [ref=e323] [cursor=pointer]:
+          - /url: https://developers.facebook.com/?ref=pf
+        - link "Careers" [ref=e326] [cursor=pointer]:
+          - /url: /careers/?ref=pf
+        - link "Cookies" [ref=e329] [cursor=pointer]:
+          - /url: "/policies/cookies/"
+        - link "Ad choices" [ref=e332] [cursor=pointer]:
+          - /url: /help/568137493302217
+        - link "Imprint/Terms" [ref=e337] [cursor=pointer]:
+          - /url: /terms?ref=pf
+        - link "Help" [ref=e340] [cursor=pointer]:
+          - /url: /help/?ref=pf
+        - link "Contact Uploading & Non-Users" [ref=e343] [cursor=pointer]:
+          - /url: /help/637205020878504
+        - link "Cancel contracts here" [ref=e346] [cursor=pointer]:
+          - /url: /help/cancelcontracts/?source=facebook.com
